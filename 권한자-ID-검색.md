@@ -1,7 +1,9 @@
 # 권한자 ID 검색 (/apply/idSearch?id={id})
+
 <img src="https://user-images.githubusercontent.com/59650255/98460418-92dc3880-21e7-11eb-93b7-9fc7616ab17a.PNG" width="20%" height="30%">
 
 # Request
+
 ### URL
 [GET] ~/apply/idSearch?id={id})
 
@@ -20,6 +22,7 @@
 ***
 
 # Response
+
 ### Description
 |변수명|설명|
 |------|---|
