@@ -2,7 +2,6 @@
   * [권한자 ID 검색](https://github.com/TEMPAUTH/TempAuthServer/wiki/%EA%B6%8C%ED%95%9C%EC%9E%90-ID-%EA%B2%80%EC%83%89)
   * [위임 받을 권한 검색](https://github.com/TEMPAUTH/TempAuthServer/wiki/%EC%9C%84%EC%9E%84%EB%B0%9B%EC%9D%84-%EA%B6%8C%ED%95%9C-%EA%B2%80%EC%83%89)
   * [위임받을 권한 선택하기](https://github.com/TEMPAUTH/TempAuthServer/wiki/%EC%9C%84%EC%9E%84%EB%B0%9B%EC%9D%84-%EA%B6%8C%ED%95%9C-%EC%84%A0%ED%83%9D%ED%95%98%EA%B8%B0)
-  * [위임받을 권한 상세보기](https://github.com/TEMPAUTH/TempAuthServer/wiki/%EC%9C%84%EC%9E%84%EB%B0%9B%EC%9D%84-%EA%B6%8C%ED%95%9C-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)
 
 ## 권한 조회 (Inquire)
   * [승인 할 나의 권한 조회](https://github.com/TEMPAUTH/TempAuthServer/wiki/%EC%8A%B9%EC%9D%B8%ED%95%A0-%EB%82%98%EC%9D%98-%EA%B6%8C%ED%95%9C-%EC%A1%B0%ED%9A%8C)
