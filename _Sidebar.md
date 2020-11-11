@@ -18,7 +18,6 @@
   * [승인된 남의 권한 조회](https://github.com/TEMPAUTH/TempAuthServer/wiki/%EC%8A%B9%EC%9D%B8%EB%90%9C-%EB%82%A8%EC%9D%98-%EA%B6%8C%ED%95%9C)
 ## 마이페이지 (MyPage)
   * [나의 권한 조회](https://github.com/TEMPAUTH/TempAuthServer/wiki/%EB%82%98%EC%9D%98-%EA%B6%8C%ED%95%9C-%EC%A1%B0%ED%9A%8C)
-  * [나의 권한 검색](https://github.com/TEMPAUTH/TempAuthServer/wiki/%EB%82%98%EC%9D%98-%EA%B6%8C%ED%95%9C-%EA%B2%80%EC%83%89)
   * [준 권한 조회](https://github.com/TEMPAUTH/TempAuthServer/wiki/%EC%A4%80-%EA%B6%8C%ED%95%9C-%EC%A1%B0%ED%9A%8C)
   * [받은 권한 조회](https://github.com/TEMPAUTH/TempAuthServer/wiki/%EB%B0%9B%EC%9D%80-%EA%B6%8C%ED%95%9C-%EC%A1%B0%ED%9A%8C)
   * [회원정보 열람 및 수정](https://github.com/TEMPAUTH/TempAuthServer/wiki/%ED%9A%8C%EC%9B%90%EC%A0%95%EB%B3%B4-%EC%97%B4%EB%9E%8C-%EB%B0%8F-%EC%88%98%EC%A0%95)
