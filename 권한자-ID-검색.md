@@ -28,10 +28,8 @@
 |------|---|
 |aAuthId|검색된 권한자의 id|
 |name|검색된 권한자의 이름|
-|authName|검색된 권한명|
-|authDetail|검색된 권한 상세정보|
-|authImg|검색된 권한의 이미지|
-
+|authName|검색된 권한자의 첫번째 권한명|
+|aAuthCnt|검색된 권한자 총 권한 수|
 ### success
     {
         "status": 200,
