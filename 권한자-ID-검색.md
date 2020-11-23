@@ -28,7 +28,7 @@
 |------|---|
 |aAuthId|검색된 권한자의 id|
 |name|검색된 권한자의 이름|
-|authName|검색된 권한자의 첫번째 권한명|
+|aAuthName|검색된 권한자의 첫번째 권한명|
 |aAuthCnt|검색된 권한자 총 권한 수|
 ### success
     {
