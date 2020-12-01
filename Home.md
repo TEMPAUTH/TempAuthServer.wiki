@@ -23,7 +23,7 @@
 <!--* ###  [신청 삭제하기](https://github.com/TEMPAUTH/TempAuthServer/wiki/%EC%8B%A0%EC%B2%AD-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0)-->
 <!--* ###  [신청한 남의 권한 상세보기](https://github.com/TEMPAUTH/TempAuthServer/wiki/%EC%8B%A0%EC%B2%AD%ED%95%9C-%EB%82%A8%EC%9D%98-%EA%B6%8C%ED%95%9C-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)-->
 
-# 권한 사용 (Useage)
+# 권한 사용 (Usage)
 * ###  [승인된 남의 권한 사용하기](https://github.com/TEMPAUTH/TempAuthServer/wiki/%EC%8A%B9%EC%9D%B8%EB%90%9C-%EB%82%A8%EC%9D%98-%EA%B6%8C%ED%95%9C-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
 * ###  [QR 발급 : 데이터 암호화]
 ()
