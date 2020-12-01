@@ -26,7 +26,6 @@
 
 ## 유저 (User)
   * [로그인](https://github.com/TEMPAUTH/TempAuthServer/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
-  * [인증서 발급 받기](https://github.com/TEMPAUTH/TempAuthServer/wiki/%EC%9D%B8%EC%A6%9D%EC%84%9C-%EB%B0%9C%EA%B8%89-%EB%B0%9B%EA%B8%B0)
 
 
 ## 권한사용 (Usage)
