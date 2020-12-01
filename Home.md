@@ -12,7 +12,7 @@
 * ###  [위임받을 권한 선택하기](https://github.com/TEMPAUTH/TempAuthServer/wiki/%EC%9C%84%EC%9E%84%EB%B0%9B%EC%9D%84-%EA%B6%8C%ED%95%9C-%EC%84%A0%ED%83%9D%ED%95%98%EA%B8%B0)
 
 
-# 권한 조회(Inquire)
+# 권한 승인(Inquire)
 * ###  [승인 할 나의 권한 조회](https://github.com/TEMPAUTH/TempAuthServer/wiki/%EC%8A%B9%EC%9D%B8%ED%95%A0-%EB%82%98%EC%9D%98-%EA%B6%8C%ED%95%9C-%EC%A1%B0%ED%9A%8C)
 * ###  [위임 승인하기](https://github.com/TEMPAUTH/TempAuthServer/wiki/%EC%9C%84%EC%9E%84-%EC%8A%B9%EC%9D%B8%ED%95%98%EA%B8%B0)
 * ###  [위임 거절하기](https://github.com/TEMPAUTH/TempAuthServer/wiki/%EC%9C%84%EC%9E%84-%EA%B1%B0%EC%A0%88%ED%95%98%EA%B8%B0)
