@@ -1,5 +1,6 @@
 ## DB 정의
   * [권한 정의](https://github.com/TEMPAUTH/TempAuthServer/wiki/%EA%B6%8C%ED%95%9C-%EC%A0%95%EC%9D%98)
+  * [DB SCHEMA](https://github.com/TEMPAUTH/TempAuthServer/wiki/DB-SCHEMA)
 
 ##  권한신청 (Apply)
   * [권한자 ID 검색](https://github.com/TEMPAUTH/TempAuthServer/wiki/%EA%B6%8C%ED%95%9C%EC%9E%90-ID-%EA%B2%80%EC%83%89)
