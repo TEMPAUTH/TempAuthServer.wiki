@@ -29,6 +29,7 @@
 
 
 ## 권한사용 (Usage)
+  * [승인된 남의 권한 조회](https://github.com/TEMPAUTH/TempAuthServer/wiki/%EC%8A%B9%EC%9D%B8%EB%90%9C-%EB%82%A8%EC%9D%98-%EA%B6%8C%ED%95%9C)
   * [QR 발급 : 데이터 암호화]
   * [QR 사용 : 복호화 및 대조]
 
