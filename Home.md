@@ -25,7 +25,7 @@
 
 # 권한 사용 (Use)
 * ###  [승인된 남의 권한 사용하기](https://github.com/TEMPAUTH/TempAuthServer/wiki/%EC%8A%B9%EC%9D%B8%EB%90%9C-%EB%82%A8%EC%9D%98-%EA%B6%8C%ED%95%9C-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
-
+* ###  [qr]
 
 # 마이 페이지(MyPage)
 * ###  [나의 권한 조회](https://github.com/TEMPAUTH/TempAuthServer/wiki/%EB%82%98%EC%9D%98-%EA%B6%8C%ED%95%9C-%EC%A1%B0%ED%9A%8C)
@@ -38,5 +38,4 @@
 # 유저(User)
 * ###  [회원가입](https://github.com/TEMPAUTH/TempAuthServer/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
 * ###  [로그인](https://github.com/TEMPAUTH/TempAuthServer/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
-* ###  [인증서 발급 받기](https://github.com/TEMPAUTH/TempAuthServer/wiki/%EC%9D%B8%EC%A6%9D%EC%84%9C-%EB%B0%9C%EA%B8%89-%EB%B0%9B%EA%B8%B0)
 
