@@ -102,4 +102,4 @@ sery|nahyun|3948|티켓|노트북 2020년 12월 25일 12:25 k열 13|abcd123|2020
 
 # E-R DIAGRAM 
 
-
+https://user-images.githubusercontent.com/54326150/101163343-d440f600-3676-11eb-972e-ba7a2731fbf0.jpg
