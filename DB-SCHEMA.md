@@ -38,14 +38,16 @@ jahyun|김자현|abcd1234|jahyun97@naver.com|acesstoken1|000000
 
 AuthNumber|AuthType|AuthName|AuthInfo|AuthExpDate
 ----------|--------|--------|--------|-----------
-2012040001|결제 비밀번호|카카오페이|000000|20210101
-2012040002|티켓|노트북 2020년 12월 25일 12:25 k열 13|abcd123|20201225
+1928|결제 비밀번호|카카오페이|000000|20210101
+3948|티켓|노트북 2020년 12월 25일 12:25 k열 13|abcd123|20201225
 
 <br><br>
 
 # REGISTED_AUTH TABLE
 
-**A_ID |** 사용자 아이디
+AUTH TABLE에서 A_ID, AuthDelegReq, AuthDelegAck 애트리뷰트가 추가됨 
+
+**A_ID |** 권한을 등록한 사용자 아이디
 
 **AuthNumber |** 권한 번호
 
@@ -59,12 +61,18 @@ AuthNumber|AuthType|AuthName|AuthInfo|AuthExpDate
 
 **AuthDelegReq |** 권한 위임 신청 여부
 
-**AuthDelegAck |** 권한 사용 여부 , DELEGATED AUTH T에 해당 권한 존재하면 0, 없으면 1
+**AuthDelegAck |** 권한 위임 신청 승인 여부 
+
+구분|AuthDelegReq|AuthDelegAck
+---|-------------|------------
+등록만 되고 위임 신청 안들어옴|0|0
+위임 신청 들어왔지만 수락 전|1|0
+위임 신청 들어와서 수랑 함|1|1
 
 **A_ID**|**AuthNumber**|AuthType|AuthName|AuthInfo|AuthExpDate|AuthDelegReq|AuthDelegAck
 ----|----------|--------|--------|--------|-----------|------------|------------
-jahyun|2012040001|결제 비밀번호|카카오페이|000000|20210101|0|0
-nahyun|2012040002|티켓|노트북 2020년 12월 25일 12:25 k열 13|abcd123|20201225|1|0
+jahyun|1928|결제 비밀번호|카카오페이|000000|20210101|0|0
+nahyun|3948|티켓|노트북 2020년 12월 25일 12:25 k열 13|abcd123|20201225|1|0
 
 
 <br><br>
@@ -88,7 +96,7 @@ nahyun|2012040002|티켓|노트북 2020년 12월 25일 12:25 k열 13|abcd123|202
 
 **P_ID**|A_ID|**AuthNumber**|AuthType|AuthName|AuthInfo|AuthExpDate
 ----|----|----------|--------|--------|--------|-----------
-sery|nahyun|2012040002|티켓|노트북 2020년 12월 25일 12:25 k열 13|abcd123|20201225
+sery|nahyun|3948|티켓|노트북 2020년 12월 25일 12:25 k열 13|abcd123|20201225
 
 <br><br>
 
