@@ -29,7 +29,7 @@
 
 
 ## 유저 (User)
-  * [로그인](https://github.com/TEMPAUTH/TempAuthServer/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
+  * [로그인 (PassportLogin)](https://github.com/TEMPAUTH/TempAuthServer/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 
 
 ## 권한사용 (Usage)
